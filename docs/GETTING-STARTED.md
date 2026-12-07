@@ -16,8 +16,9 @@ checksums, installs RiffSona for your Windows account and, on a PC with an
 NVIDIA GPU, sets up the RiffSona AI model (about 10 GB download, 12 GB on disk; it
 installs Python 3.12 for your account with winget if it is missing). The model
 needs an NVIDIA GPU with 8 GB of video memory and about 2.5 GB of available
-system memory when it loads (a 16 GB PC is enough). Run the same line again to
-update, or to resume if the download was interrupted. On a PC without an NVIDIA
+system memory when it loads (a 16 GB PC is enough). It also sets up lyric
+timing (about 290 MB) for follow-along lyrics. Run the same line again to
+update (instrument packs are skipped when unchanged), or to resume if the download was interrupted. On a PC without an NVIDIA
 GPU you get RiffSona Compact, which runs on the CPU.
 
 Already installed? Open the RiffSona folder

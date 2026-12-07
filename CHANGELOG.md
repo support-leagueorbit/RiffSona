@@ -1,4 +1,17 @@
-# RiffSona 0.6.2 Windows preview
+# RiffSona 0.6.3 Windows preview
+
+- Follow-along lyrics: the one-line installer now also sets up lyric timing
+  (about 290 MB), so Now Playing highlights the line being sung on new
+  installs too. Before, this was a separate add-on most installs never got.
+- Shuffle: every style can be ticked for shuffle again. 0.6.x stopped at 24
+  styles; there are 28 now.
+- Faster updates: the installer skips the 8.6 GB of instrument packs when the
+  installed set is already current (from the next update after this one).
+
+Already installed? Run the install line again: it updates the app and adds
+lyric timing; the model download is kept.
+
+Earlier changes, from 0.6.2:
 
 Lets the RiffSona model run on a 16 GB laptop that is also running a
 browser, OBS and OBS Companion.
@@ -12,7 +25,7 @@ browser, OBS and OBS Companion.
 Already on 0.6.1? Run the install line again: it updates the app; the model
 download is kept.
 
-Earlier changes, from 0.6.1:
+From 0.6.1:
 
 Fixes the RiffSona model on new installs and makes it fit 16 GB laptops.
 
