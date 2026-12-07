@@ -1,13 +1,24 @@
-# RiffSona 0.6.4 Windows preview
+# RiffSona 0.6.5 Windows preview
+
+- One install per PC: the instruments, the AI model and lyric timing now go in
+  %ProgramData%\RiffSona, shared by every Windows user of the PC. Another
+  user runs the same install line and downloads only the small program. No
+  administrator rights are needed. Running the install line on a PC that had
+  an earlier version moves that user's copies there (no new download).
+- Drums and bass: the orchestral bass drum and timpani are stronger, the
+  chillhop and dusty breaks snares are louder, the growly bass guitar has more
+  low end, and the acid (303) bass is softer and less harsh.
+
+Already installed? Run the install line again: unchanged instruments and the
+model are kept.
+
+Earlier changes, from 0.6.4:
 
 - Singing by style works on new installs: styles that are usually sung (pop,
   rock, R&B, hip hop, country, soul and others) now start with singing on, so
   "Singing: By style" no longer plays everything instrumental. Your own
   per-style choices are kept. "Singing: On" and "Off" still override every style.
 - Windows file properties show the real version (they said 0.5.10).
-
-Already installed? Run the install line again: unchanged instruments and the
-model are kept.
 
 Earlier changes, from 0.6.3:
 

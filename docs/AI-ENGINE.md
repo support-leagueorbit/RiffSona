@@ -10,7 +10,7 @@ Model: https://huggingface.co/ACE-Step/Ace-Step1.5
 
 Run "Set up RiffSona model" in this folder (or the one-line installer in the
 README). It needs Python 3.12 and an NVIDIA GPU, and installs into
-%LOCALAPPDATA%/Riffsona/models/ace-step: code/ at the pinned commit, weights/
+%ProgramData%/RiffSona/models/ace-step (shared by every Windows user of the PC): code/ at the pinned commit, weights/
 checked file by file against Hugging Face's checksums, venv/ from a hash-locked
 requirements file, and the adapter. silence_latent.pt is converted to
 safetensors without unpickling; the player does not permit pickle loading.

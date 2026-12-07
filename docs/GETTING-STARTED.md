@@ -40,6 +40,10 @@ No administrator rights are required. Open Riffsona from the Start menu.
 The program installs to `%LOCALAPPDATA%\Programs\RiffSona`. Setup updates the
 Start menu and Windows Apps registration to the new location. Existing songs
 and settings are read from the same user-data folder.
+The instruments, the AI model and lyric timing install once per PC in
+`%ProgramData%\RiffSona`, shared by every Windows user: another user installs
+only the small program and reuses them. Installs from before 0.6.5 move this
+user's copies there.
 Setup shows the install location and startup option on one screen. Finish
 any running installed session before updating. Use the tray's Quit command
 or disconnect the MCP client that owns the session. A progress window shows archive checks, extraction and Windows
@@ -236,7 +240,7 @@ free GPU memory and 8 GiB free system RAM. The setup download includes the
 player, the RiffSona adapter and all generation scripts, but not Python, Torch
 or the base weights. The easy installer, or **Set up RiffSona model** in the
 RiffSona folder, downloads and verifies those into
-%LOCALAPPDATA%\Riffsona\models\ace-step, where RiffSona finds them without any
+%ProgramData%\RiffSona\models\ace-step, where RiffSona finds them without any
 settings. Voice Studio is not required. See AI-ENGINE.md.
 
 The program and setup have an original Riffsona icon. This development build is
