@@ -15,7 +15,7 @@ irm https://github.com/support-leagueorbit/RiffSona/releases/latest/download/ins
 
 That downloads the latest release, checks every file against the release's
 checksums, installs RiffSona for your Windows account and, on a PC with an
-NVIDIA GPU, sets up the AI model (about 15 GB). Run it again to update or to
+NVIDIA GPU, sets up the AI model (about 10 GB; 8 GB laptop GPUs work). Run it again to update or to
 resume. Manual steps and requirements: [docs/GETTING-STARTED.md](docs/GETTING-STARTED.md).
 
 ## OBS

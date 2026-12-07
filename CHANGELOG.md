@@ -1,4 +1,21 @@
-# RiffSona 0.6.0 Windows preview
+# RiffSona 0.6.1 Windows preview
+
+Fixes the RiffSona model on new installs and makes it fit 16 GB laptops.
+
+- Fixed: after the one-line install, Check GPU & readiness said the ACE-Step
+  code revision was unsupported, so songs fell back to RiffSona Compact.
+- Laptops: the model now runs on 8 GB laptop GPUs (for example an RTX 4070
+  Laptop GPU) next to OBS and a browser. Below 8 GiB of free video memory its
+  text encoder runs on the CPU (about 2 seconds more per song). It needs about
+  4 GiB of available system memory to load instead of 8 GiB, and about 3 GiB
+  while a song renders.
+- Smaller model setup: only the Python packages RiffSona uses (about 10 GB
+  download in all), and no leftover copy of them in the pip cache.
+
+Already on 0.6.0 with the model? Run the install line again: it updates the
+app and the model environment in place.
+
+Earlier changes, from 0.6.0:
 
 New songs now come from the RiffSona model: ACE-Step 1.5 turbo with
 RiffSona's own trained adapter. In blind tests against the base model it sings

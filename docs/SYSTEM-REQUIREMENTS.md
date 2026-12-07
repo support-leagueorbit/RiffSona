@@ -6,7 +6,7 @@ RiffSona runs on a Windows x64 PC. Playback, the instrument composer, AI song ge
 | --- | --- |
 | Play saved music | Windows 11 x64, the Microsoft Edge WebView2 Evergreen Runtime for the desktop window, and an audio output. The installed app can play saved WAV files without an AI model or a dedicated GPU. |
 | Compose with instruments | The desktop requirements above. The built-in synthesizers run on the CPU. The separate instrument pack provides the recorded instruments. |
-| Generate new AI songs or instrumentals | A supported ACE-Step 1.5 Turbo installation, its Windows Python environment, an NVIDIA CUDA GPU with **7 GiB of free GPU memory**, **8 GiB of free system RAM**, and **2 GiB of free workspace disk space** at the readiness check. |
+| Generate new AI songs or instrumentals | The RiffSona model (set up by the installer), an NVIDIA CUDA GPU with **6.25 GiB of free GPU memory** (8 GB laptop GPUs work; below 8 GiB free the text encoder runs on the CPU), **4 GiB of available system RAM** when the model loads, and **2 GiB of free workspace disk space**. A render stops only if free system RAM falls below **1 GiB**. |
 | Sing with the RiffSona native singer (preview) | English lyrics and a supported NVIDIA CUDA GPU. Allow **6 GiB of free GPU memory** and **10 GiB of free system RAM** at startup, plus about **4 GiB of disk space** for the installed singing pack. The Windows supervisor stops the singer if free system RAM drops below **5 GiB**. |
 | Scroll lyrics from the recording | The optional local lyric timing runtime. The basic English recognizer runs on the CPU. Vocal isolation uses the ACE-Step Python environment and CUDA when enough memory is available. The larger optional recognizer also needs additional free RAM. |
 
@@ -14,7 +14,7 @@ The current desktop build has been exercised on Windows 11. [Microsoft WebView2 
 
 ## Recommended setup for AI generation
 
-- A Windows 11 x64 PC with **32 GB of RAM**, a CUDA-capable NVIDIA GPU with **12 GB of dedicated GPU memory**, and an SSD. The development PC has 32 GB of RAM and an RTX 4070 with 12 GB of VRAM. These are practical starting specifications. The app checks available memory when generation begins, so other running apps affect readiness.
+- A Windows 11 x64 PC with **16 GB of RAM** or more, a CUDA-capable NVIDIA GPU with **8 GB of dedicated GPU memory** or more (12 GB recommended), and an SSD. The development PC has 32 GB of RAM and an RTX 4070 with 12 GB of VRAM. These are practical starting specifications. The app checks available memory when generation begins, so other running apps affect readiness.
 - On the development PC, the native singer took about **10 minutes 24 seconds** and peaked at **2.63 GiB of GPU allocation** on a two-minute test score. That time includes the vocal render, lyric checks, and re-singing selected lines.
 - About **40 GiB of free SSD space** if you want the full instrument library and local AI runtime together. The nine instrument archives use about **8.6 GiB** and the extracted library adds about **8.6 GiB**. The tested ACE-Step code, Python environment and three required checkpoint folders use another **12.3 GiB**. Allow additional space for saved tracks, build caches, and downloads you choose to keep.
 - The supported ACE-Step checkout starts at revision `ca1e85fe`. Its `weights` directory needs `acestep-v15-turbo`, `vae`, and `Qwen3-Embedding-0.6B`. Follow the setup instructions for the supported `silence_latent.safetensors` copy. [ACE-Step 1.5 model](https://huggingface.co/ACE-Step/Ace-Step1.5)
