@@ -1,4 +1,18 @@
-# RiffSona 0.6.5 Windows preview
+# RiffSona 0.6.6 Windows preview
+
+- Organs are out of the music rotation in every style.
+- Instruments that did not sound right are out of the rotation: the synth,
+  talk-box, g-funk and analog leads, saxophones, trumpet, flutes, harmonica,
+  recorder, horn section, French horn and trombone chords, Wurlitzer, jazz and
+  archtop guitar, lead and clean guitar melodies, violin and cello melodies,
+  orchestral strings and hits, synth stabs, pluck and harp arpeggios, turntable
+  scratches, and the rain, thunder and lakeshore sounds. Styles that used them
+  now play piano, bells, vibraphone, mallets or Rhodes instead.
+
+Already installed? Run the install line again: unchanged instruments and the
+model are kept.
+
+Earlier changes, from 0.6.5:
 
 - One install per PC: the instruments, the AI model and lyric timing now go in
   %ProgramData%\RiffSona, shared by every Windows user of the PC. Another
@@ -8,9 +22,6 @@
 - Drums and bass: the orchestral bass drum and timpani are stronger, the
   chillhop and dusty breaks snares are louder, the growly bass guitar has more
   low end, and the acid (303) bass is softer and less harsh.
-
-Already installed? Run the install line again: unchanged instruments and the
-model are kept.
 
 Earlier changes, from 0.6.4:
 
