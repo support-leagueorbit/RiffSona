@@ -1,4 +1,18 @@
-# RiffSona 0.6.1 Windows preview
+# RiffSona 0.6.2 Windows preview
+
+Lets the RiffSona model run on a 16 GB laptop that is also running a
+browser, OBS and OBS Companion.
+
+- The model now starts with about 2.5 GiB of available system memory
+  (0.6.1 asked for 4 GiB, so busy laptops fell back to RiffSona Compact).
+  Windows pages out idle apps to make room while a song renders.
+- A render stops for memory only when free RAM stays below 0.5 GiB for
+  8 seconds, not on a brief dip while the model loads.
+
+Already on 0.6.1? Run the install line again: it updates the app; the model
+download is kept.
+
+Earlier changes, from 0.6.1:
 
 Fixes the RiffSona model on new installs and makes it fit 16 GB laptops.
 
@@ -15,7 +29,7 @@ Fixes the RiffSona model on new installs and makes it fit 16 GB laptops.
 Already on 0.6.0 with the model? Run the install line again: it updates the
 app and the model environment in place.
 
-Earlier changes, from 0.6.0:
+From 0.6.0:
 
 New songs now come from the RiffSona model: ACE-Step 1.5 turbo with
 RiffSona's own trained adapter. In blind tests against the base model it sings
