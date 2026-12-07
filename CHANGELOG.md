@@ -1,4 +1,15 @@
-# RiffSona 0.6.3 Windows preview
+# RiffSona 0.6.4 Windows preview
+
+- Singing by style works on new installs: styles that are usually sung (pop,
+  rock, R&B, hip hop, country, soul and others) now start with singing on, so
+  "Singing: By style" no longer plays everything instrumental. Your own
+  per-style choices are kept. "Singing: On" and "Off" still override every style.
+- Windows file properties show the real version (they said 0.5.10).
+
+Already installed? Run the install line again: unchanged instruments and the
+model are kept.
+
+Earlier changes, from 0.6.3:
 
 - Follow-along lyrics: the one-line installer now also sets up lyric timing
   (about 290 MB), so Now Playing highlights the line being sung on new
