@@ -1,0 +1,2 @@
+Optional ACE-Step 1.5 model: https://huggingface.co/ACE-Step/Ace-Step1.5
+Model card declares MIT. The base weights and runtime are not in this package; the model setup downloads them from the links above. This package includes the RiffSona adapter (models/riffsona-d1), trained by LeagueOrbit on audio generated with that model.

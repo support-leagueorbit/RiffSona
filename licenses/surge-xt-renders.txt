@@ -1,0 +1,36 @@
+Surge XT renders (third_party/surge-*)
+=======================================
+
+These instruments are audio recorded note by note from Surge XT 1.3.4, the free and open
+source synthesizer (https://surge-synthesizer.github.io/, source
+https://github.com/surge-synthesizer/surge, GPL-3.0-or-later), playing its own factory
+patches. Surge XT was built from the official 1.3.4 source release on this PC (only its
+Python module, "surgepy") and driven by tools/surge-render/surge_render.py. No Surge code
+or patch file is shipped with AI Music; only the rendered WAV files and our own SFZ maps.
+
+The Surge Synth Team FAQ expressly permits commercial distribution of samples
+rendered with Surge XT, including renders from factory presets:
+https://surge-synth-team.org/surge-xt/faq/
+RiffSona distributes its rendered notes and SFZ maps with this credit.
+
+Rendering: 48 kHz, 24-bit stereo, one note every three semitones at one to three
+velocities, reverb and delay effects switched off (the app adds its own room). Each
+instrument is normalised as a whole (velocity differences kept).
+
+Folder            Surge XT factory patch                     Notes
+surge-ep1         Keys/EP 1                                   warm tine electric piano
+surge-ep2         Keys/EP 2                                   brighter tine electric piano (bark at high velocity)
+surge-dxep        Keys/DX EP                                  FM electric piano
+surge-brass1      Brass/Synth Brass 1                         warm analog brass
+surge-jx-brass    Brass/JX-10 Double Brass                    bright brass with an octave below
+surge-juno-str    Polysynths/Juno-60 Strings                  string machine
+surge-warm-pad    Pads/MKS-70 Warm Pad                        played an octave up (patch sounds an octave low)
+surge-choir       Pads/Synth Choir MW O-Ah                    synth choir
+surge-moog-lead   Leads/Moogy Saw                             analog mono lead
+surge-talky       Leads/Talky 1 MW                            vowel-filtered lead
+surge-rubber-bass Basses/Rubber Bass                          played an octave up (patch sounds an octave low)
+surge-smooth-stab Polysynths/Smooth Stabs                     soft chord stab
+surge-house-organ Keys/House Organ                            played two octaves up (patch sounds two octaves low)
+
+Checksums of the rendered files: surge-xt-renders-wav.sha256.
+Surge XT: Copyright the Surge Synth Team and contributors (see its AUTHORS file).
