@@ -1,4 +1,17 @@
-# RiffSona 0.6.6 Windows preview
+# RiffSona 0.6.7 Windows preview
+
+- The Studio randomizer plays all the styles you tick: each tune draws a style
+  at random, every style equally likely and never the same style twice in a
+  row. Before, a style with many saved tracks (synthwave, often) could play
+  almost every time.
+- Bells are out of every style. Synthwave now plays without a lead; Rock and
+  Blues lead on electric guitar; Funk plays muted guitar with Rhodes; Reggae
+  drops the marimba; Pop, Trap, Electronic, Hip Hop and Ambient lead on piano.
+
+Already installed? Run the install line again: unchanged instruments and the
+model are kept.
+
+Earlier changes, from 0.6.6:
 
 - Organs are out of the music rotation in every style.
 - Instruments that did not sound right are out of the rotation: the synth,
@@ -7,10 +20,8 @@
   archtop guitar, lead and clean guitar melodies, violin and cello melodies,
   orchestral strings and hits, synth stabs, pluck and harp arpeggios, turntable
   scratches, and the rain, thunder and lakeshore sounds. Styles that used them
-  now play piano, bells, vibraphone, mallets or Rhodes instead.
-
-Already installed? Run the install line again: unchanged instruments and the
-model are kept.
+  now play piano, vibraphone, mallets or Rhodes instead (bells were removed
+  in 0.6.7).
 
 Earlier changes, from 0.6.5:
 
